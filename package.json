@@ -4,14 +4,14 @@
 	"description": "Crawls through instagram pages and stores posts, comments and details",
 	"main": "main.js",
 	"dependencies": {
-		"apify": "^0.20.2",
+		"apify": "^3.5.2",
 		"request-promise-native": "^1.0.8",
 		"safe-eval": "^0.4.1",
-		"underscore": "^1.9.2"
+		"underscore": "^1.13.7"
 	},
 	"devDependencies": {
-		"@apify/eslint-config": "0.0.3",
-		"eslint": "^6.8.0"
+		"@apify/eslint-config": "1.1.0",
+		"eslint": "^9.39.2"
 	},
 	"scripts": {
 		"start": "node main.js",
